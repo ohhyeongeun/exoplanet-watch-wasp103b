@@ -1,0 +1,95 @@
+{
+    "user_info": {
+        "Directory with FITS files": "./dataset",
+        "Directory to Save Plots": "./exotic_results",
+        "Directory of Flats": null,
+        "Directory of Darks": "./dataset/darks",
+        "Directory of Biases": null,
+        "Demosaic Format": null,
+        "Demosaic Output": null,
+        "AAVSO Observer Code (blank if none)": "",
+        "Secondary Observer Codes (blank if none)": "",
+        "Observation date": "2021-07-19",
+        "Obs. Latitude": "+31.68",
+        "Obs. Longitude": "-110.88",
+        "Obs. Elevation (meters; Note: leave blank if unknown)": 1268,
+        "Camera Type (CCD or DSLR)": "CCD",
+        "Pixel Binning": "1x1",
+        "Filter Name (aavso.org/filters)": "CV",
+        "Observing Notes": "NASA Exoplanet Watch assigned dataset - MicroObservatory Cecilia (Whipple Observatory). Reduced with EXOTIC 4.3.1.",
+        "Plate Solution? (y/n)": "n",
+        "Add Comparison Stars from AAVSO? (y/n)": "n",
+        "Target Star X & Y Pixel": [
+            381,
+            160
+        ],
+        "Comparison Star(s) X & Y Pixel": [
+            [
+                624,
+                114
+            ],
+            [
+                479,
+                126
+            ],
+            [
+                279,
+                400
+            ],
+            [
+                245,
+                362
+            ],
+            [
+                596,
+                215
+            ]
+        ]
+    },
+    "planetary_parameters": {
+        "Target Star RA": "16:37:15.57",
+        "Target Star Dec": "+07:11:00.15",
+        "Planet Name": "WASP-103 b",
+        "Host Star Name": "WASP-103",
+        "Orbital Period (days)": 0.925542,
+        "Orbital Period Uncertainty": 1.9e-05,
+        "Published Mid-Transit Time (BJD-UTC)": 2456459.59957,
+        "Mid-Transit Time Uncertainty": 0.00075,
+        "Ratio of Planet to Stellar Radius (Rp/Rs)": 0.1093,
+        "Ratio of Planet to Stellar Radius (Rp/Rs) Uncertainty": 0.0019,
+        "Ratio of Distance to Stellar Radius (a/Rs)": 2.978,
+        "Ratio of Distance to Stellar Radius (a/Rs) Uncertainty": 0.05,
+        "Orbital Inclination (deg)": 86.3,
+        "Orbital Inclination (deg) Uncertainty": 2.7,
+        "Orbital Eccentricity (0 if null)": 0.0,
+        "Argument of Periastron (deg)": 0.0,
+        "Star Effective Temperature (K)": 6110.0,
+        "Star Effective Temperature (+) Uncertainty": 160.0,
+        "Star Effective Temperature (-) Uncertainty": -160.0,
+        "Star Metallicity ([FE/H])": 0.06,
+        "Star Metallicity (+) Uncertainty": 0.13,
+        "Star Metallicity (-) Uncertainty": -0.13,
+        "Star Surface Gravity (log(g))": 4.22,
+        "Star Surface Gravity (+) Uncertainty": 0.12,
+        "Star Surface Gravity (-) Uncertainty": -0.05,
+        "Star Distance (pc)": null,
+        "Star Proper Motion RA (mas/yr)": null,
+        "Star Proper Motion DEC (mas/yr)": null
+    },
+    "optional_info": {
+        "Pre-reduced File:": "./prereduced_wasp103b.csv",
+        "Pre-reduced File Time Format (BJD_TDB, JD_UTC, MJD_UTC)": "JD_UTC",
+        "Pre-reduced File Units of Flux (flux, magnitude, millimagnitude)": "flux",
+        "Comparison Star used in Photometry (leave blank if none)": {
+            "ra": "16:35:51.25",
+            "dec": "+07:14:59.68",
+            "x": "581",
+            "y": "142"
+        },
+        "Filter Minimum Wavelength (nm)": 400,
+        "Filter Maximum Wavelength (nm)": 700,
+        "Image Scale (Ex: 5.21 arcsecs/pixel)": 5.171,
+        "Exposure Time (s)": 60.0,
+        "Random Seed": 42
+    }
+}

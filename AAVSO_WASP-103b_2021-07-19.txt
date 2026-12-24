@@ -1,0 +1,49 @@
+#TYPE=EXOPLANET
+#OBSCODE=
+#SECONDARY_OBSCODES=
+#SOFTWARE=EXOTIC v4.3.1
+#DELIM=,
+#DATE_TYPE=BJD_TDB
+#OBSTYPE=CCD
+#STAR_NAME=WASP-103
+#EXOPLANET_NAME=WASP-103 b
+#BINNING=1x1
+#EXPOSURE_TIME=60.0
+#COMP_STAR-XC={"ra": "16:35:51.25", "dec": "+07:14:59.68", "x": "581", "y": "142"}
+#NOTES=NASA Exoplanet Watch assigned dataset - MicroObservatory Cecilia (Whipple Observatory). Reduced with EXOTIC 4.3.1.
+#DETREND_PARAMETERS=AIRMASS, AIRMASS CORRECTION FUNCTION
+#MEASUREMENT_TYPE=Rnflux
+#FILTER=CV
+#FILTER-XC={"name": "CV", "desc": "Clear (unfiltered) reduced to V sequence", "fwhm": [{"value": "400.0", "units": "nm"}, {"value": "700.0", "units": "nm"}]}
+#PRIORS=Period=0.925542 +/- 1.9e-05,Rp/R*=0.1093 +/- 0.0019,a/R*=2.978 +/- 0.05,inc=86.3 +/- 2.7,ecc=0.0,u0=0.364 +/- 0.05,u1=0.065 +/- 0.05,u2=0.633 +/- 0.05,u3=-0.338 +/- 0.05
+#PRIORS-XC={"Period": {"value": "0.925542", "uncertainty": "1.9e-05", "units": "days"}, "Rp/R*": {"value": "0.1093", "uncertainty": "0.0019"}, "a/R*": {"value": "2.978", "uncertainty": "0.05"}, "inc": {"value": "86.3", "uncertainty": "2.7", "units": "degrees"}, "ecc": {"value": "0.0", "uncertainty": null}, "u0": {"value": "0.364", "uncertainty": "0.05"}, "u1": {"value": "0.065", "uncertainty": "0.05"}, "u2": {"value": "0.633", "uncertainty": "0.05"}, "u3": {"value": "-0.338", "uncertainty": "0.05"}}
+#RESULTS=Tc=2459415.79 +/- 0.14,Rp/R*=0.135 +/- 0.04,inc=83.71 +/- 2.49,Am1=1.1 +/- 0.22,Am2=-0.24 +/- 0.14
+#RESULTS-XC={"Tc": {"value": "2459415.79", "uncertainty": "0.14", "units": "BJD_TDB"}, "Rp/R*": {"value": "0.135", "uncertainty": "0.04"}, "inc": {"value": "83.71", "uncertainty": "2.49"}, "Am1": {"value": "1.1", "uncertainty": "0.22"}, "Am2": {"value": "-0.24", "uncertainty": "0.14"}, "Duration": {"value": "0.026", "uncertainty": "0.031", "units": "days"}}
+# EXOTIC is developed by Exoplanet Watch (exoplanets.nasa.gov/exoplanet-watch/), a citizen science project managed by NASA's Jet Propulsion Laboratory on behalf of NASA's Universe of Learning. This work is supported by NASA under award number NNX16AC65A to the Space Telescope Science Institute.
+# Use of this data is governed by the AAVSO Data Usage Guidelines: aavso.org/data-usage-guidelines
+#DATE,DIFF,ERR,DETREND_1,DETREND_2
+2459415.72327236,0.857361,0.420254,1.1433,0.8402429
+2459415.72535282,0.880176,0.103637,1.1475,0.8393993
+2459415.72743468,1.153023,0.165667,1.152,0.8384963
+2459415.7315971,1.119824,0.111646,1.1615,0.8365932
+2459415.75034584,0.647295,0.073595,1.2164,0.8256798
+2459415.7524276,0.607112,0.180723,1.2238,0.8242197
+2459415.75450926,0.648861,0.081164,1.2316,0.8226834
+2459415.75660272,0.823598,0.041337,1.2396,0.8211108
+2459415.75868498,0.863624,0.036801,1.2479,0.8194823
+2459415.76076654,0.752096,0.034263,1.2565,0.8177984
+2459415.7628478,0.844849,0.03728,1.2655,0.8160399
+2459415.76909408,0.798523,0.026672,1.2942,0.8104574
+2459415.77117614,0.826556,0.029507,1.3046,0.808444
+2459415.7732689,0.695575,0.247451,1.3153,0.8063776
+2459415.77534976,0.766903,0.027066,1.3264,0.8042396
+2459415.77743092,0.810619,0.02811,1.3379,0.8020305
+2459415.77951238,0.811597,0.041877,1.3498,0.799751
+2459415.78159484,1.067235,0.257016,1.3621,0.7974017
+2459415.78576625,0.378655,0.286161,1.3881,0.7924583
+2459415.78992777,0.765355,0.030751,1.4161,0.7871689
+2459415.79618105,0.526884,0.236047,1.4619,0.778593
+2459415.79826121,0.77375,0.034229,1.4783,0.7755449
+2459415.80034097,0.816276,0.037107,1.4953,0.7723979
+2459415.8086769,0.901486,0.139099,1.5701,0.7587021
+2459415.81075766,0.73482,0.07551,1.5905,0.7550092
